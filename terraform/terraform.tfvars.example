@@ -1,0 +1,9 @@
+# Copy this file to terraform.tfvars and update with your values
+# terraform.tfvars is in .gitignore and should not be committed
+
+location            = "eastus"
+environment         = "prod"
+app_name            = "fpt-employee"
+postgres_admin_login = "fptadmin"
+container_image     = "" # Leave empty to use ACR, or specify full image path
+
